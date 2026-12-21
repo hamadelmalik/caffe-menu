@@ -1,0 +1,708 @@
+
+/* ========================================
+   1. General Settings
+======================================== */
+
+:root {
+    --primary: #640023;
+    --primary-dark: #4d001b;
+    --gold: #ca8a04;
+    --background: #f7f6f6;
+    --border: #e5d9dc;
+    --text: #242124;
+    --muted: #858085;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Tajawal', sans-serif;
+    background: #fff;
+    color: var(--text);
+    margin: 0;
+    font-size: 14px;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ========================================
+   2. Announcement Bar
+======================================== */
+
+.announcement-bar {
+    background: var(--primary);
+    color: #fff;
+    padding: 7px 10px;
+    font-size: 12px;
+}
+
+/* ========================================
+   3. Header
+======================================== */
+
+.site-header {
+    background: #fff;
+    border-bottom: 1px solid var(--border);
+}
+
+.site-header .navbar {
+    min-height: 66px;
+    padding: 10px 0;
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--text);
+    line-height: 1.2;
+}
+
+.brand-logo:hover {
+    color: var(--primary);
+}
+
+.brand-logo strong {
+    display: block;
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.brand-logo small {
+    display: block;
+    font-size: 10px;
+    color: var(--muted);
+    margin-top: 3px;
+}
+
+.brand-icon {
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--primary);
+    color: white;
+    border-radius: 4px;
+    font-size: 19px;
+}
+
+.main-nav .nav-link {
+    color: #615a5d;
+    font-size: 13px;
+    padding: 12px 10px !important;
+    transition: 0.2s;
+}
+
+.main-nav .nav-link:hover,
+.main-nav .nav-link.active {
+    color: var(--primary);
+}
+
+.main-nav .nav-link.active {
+    font-weight: 700;
+    border-bottom: 2px solid var(--primary);
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.header-action {
+    min-width: 35px;
+    height: 35px;
+    border: 1px solid var(--border);
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    position: relative;
+    padding: 0 9px;
+    border-radius: 3px;
+}
+
+.header-action:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.cart-count {
+    background: var(--primary);
+    color: white;
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 10px;
+}
+
+.cart-label {
+    font-size: 12px;
+}
+
+/* ========================================
+   4. Page Intro
+======================================== */
+
+.page-intro {
+    background: #f5f4f4;
+    padding: 30px 0;
+    border-bottom: 1px solid var(--border);
+    text-align: right;
+}
+
+.breadcrumb-custom {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 12px;
+}
+
+.breadcrumb-custom a {
+    color: var(--muted);
+}
+
+.breadcrumb-custom a:hover {
+    color: var(--primary);
+}
+
+.page-intro h1 {
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.page-intro > .container > p {
+    color: #777075;
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin-bottom: 20px;
+}
+
+/* ========================================
+   5. Store Categories
+======================================== */
+
+.category-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+}
+
+.category-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--border);
+    background: #fff;
+    color: #51494d;
+    border-radius: 25px;
+    padding: 5px 11px;
+    font-size: 11px;
+    line-height: 1.4;
+    white-space: nowrap;
+    transition: 0.2s;
+}
+
+.category-pill:hover,
+.category-pill.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: white;
+}
+
+/* ========================================
+   6. Products Section
+======================================== */
+
+.products-section {
+    padding-top: 30px;
+    padding-bottom: 45px;
+}
+
+
+/* ========================================
+   Products Toolbar
+======================================== */
+
+.products-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 14px 0;
+    margin-bottom: 22px;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.toolbar-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.toolbar-group span {
+    color: var(--muted);
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.toolbar-group .form-select {
+    width: auto;
+    min-width: 125px;
+    height: 36px;
+    padding: 5px 30px 5px 12px;
+    border: 1px solid var(--border);
+    border-radius: 25px;
+    background-color: #fff;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 12px;
+    box-shadow: none;
+    cursor: pointer;
+}
+
+.toolbar-group .form-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(100, 0, 35, 0.07);
+}
+
+.toolbar-group small {
+    color: var(--muted);
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+/* Responsive */
+
+@media (max-width: 767px) {
+    .products-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .toolbar-group {
+        width: 100%;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .toolbar-group .form-select {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .toolbar-group small {
+        width: 100%;
+        text-align: right;
+    }
+}
+
+/* ========================================
+   7. Product Cards
+======================================== */
+
+.product-card {
+    height: 100%;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    overflow: hidden;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(50, 0, 20, 0.08);
+}
+
+.product-image {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    background: #f1f1f1;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.04);
+}
+
+.discount-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 2;
+    background: #f9bd45;
+    color: #5b3b00;
+    font-size: 11px;
+    padding: 5px 8px;
+    border-radius: 3px;
+}
+
+.product-info {
+    padding: 13px 12px 11px;
+    text-align: right;
+}
+
+.product-info h3 {
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 3px;
+    color: var(--text);
+}
+
+.product-info p {
+    color: var(--muted);
+    font-size: 11px;
+    margin-bottom: 7px;
+    min-height: 17px;
+}
+
+.product-price {
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: 800;
+    margin-bottom: 9px;
+}
+
+.product-price del {
+    color: #aaa;
+    font-size: 11px;
+    font-weight: 400;
+    margin-right: 5px;
+}
+
+
+.add-cart-btn {
+    position: absolute;
+    bottom: 12px;
+    left: 12px;
+    right: auto;
+
+    width: auto;
+    min-width: 42px;
+    height: 42px;
+    padding: 0 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    border: none;
+    border-radius: 60px;
+    background: #640023;
+    color: #fff;
+    font-family: 'Tajawal', sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+    z-index: 5;
+    opacity: 1;
+    transform: none;
+}
+
+.add-cart-btn:hover {
+    background: var(--primary-dark);
+}
+
+.add-cart-btn i {
+    margin-left: 5px;
+}
+
+/* ========================================
+   8. Newsletter
+======================================== */
+
+.newsletter-section {
+    background: #f5f4f4;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    padding: 35px 0;
+}
+
+.newsletter-section h2 {
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.newsletter-section p {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 0;
+}
+
+.newsletter-form {
+    display: flex;
+    gap: 8px;
+}
+
+.newsletter-form .form-control {
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    font-family: inherit;
+    font-size: 13px;
+    padding: 10px 13px;
+}
+
+.newsletter-form .form-control:focus {
+    border-color: var(--primary);
+    box-shadow: none;
+}
+
+.main-button {
+    border: 0;
+    border-radius: 3px;
+    background: var(--primary);
+    color: white;
+    padding: 9px 25px;
+    font-family: inherit;
+    white-space: nowrap;
+}
+
+.main-button:hover {
+    background: var(--primary-dark);
+}
+
+/* ========================================
+   9. Footer
+======================================== */
+
+.site-footer {
+    background: #fff;
+    padding: 35px 0 15px;
+}
+
+.site-footer h5 {
+    font-size: 15px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.site-footer p,
+.site-footer a {
+    display: block;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.9;
+    margin-bottom: 5px;
+}
+
+.site-footer a:hover {
+    color: var(--primary);
+}
+
+.footer-bottom {
+    border-top: 1px solid var(--border);
+    margin-top: 20px;
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+/* ========================================
+   10. Responsive Design
+======================================== */
+
+@media (max-width: 991px) {
+
+    .main-nav {
+        padding-top: 12px;
+    }
+
+    .main-nav .nav-link {
+        padding: 9px 5px !important;
+    }
+
+    .header-actions {
+        padding: 12px 0 5px;
+    }
+
+    .product-image {
+        height: 190px;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .announcement-bar {
+        font-size: 10px;
+    }
+
+    .site-header .navbar {
+        min-height: 58px;
+    }
+
+    .page-intro {
+        padding: 25px 0;
+    }
+
+    .page-intro h1 {
+        font-size: 28px;
+    }
+
+    .page-intro > .container > p {
+        font-size: 13px;
+    }
+
+    .category-pills {
+        gap: 5px;
+    }
+
+    .category-pill {
+        padding: 4px 9px;
+        font-size: 10px;
+    }
+
+    .products-section {
+        padding-top: 20px;
+        padding-bottom: 30px;
+    }
+
+    .products-toolbar {
+        flex-wrap: wrap;
+        padding: 12px 0;
+    }
+
+    .toolbar-right,
+    .toolbar-left {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .product-image {
+        height: 155px;
+    }
+
+    .product-info {
+        padding: 10px 8px;
+    }
+
+    .product-info h3 {
+        font-size: 13px;
+    }
+
+    .product-info p {
+        font-size: 10px;
+    }
+
+    .product-price {
+        font-size: 13px;
+    }
+
+    .add-cart-btn {
+        font-size: 11px;
+        padding: 8px 5px;
+    }
+
+    .newsletter-section {
+        padding: 25px 0;
+    }
+
+    .newsletter-section h2 {
+        font-size: 19px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+/* ========================================
+   STORE CATEGORIES
+======================================== */
+
+.category-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    width: 100%;
+    margin: 25px auto 35px;
+    padding: 0 15px;
+    transform: translateX(88px);
+}
+
+.category-item {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 10px;
+    border: 1px solid #e5e5e5;
+    border-radius: 25px;
+    background: #fff;
+    color: #555;
+    text-decoration: none;
+    font-family: 'Tajawal', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+.category-item:hover,
+.category-item.active {
+    background: #640023;
+    color: #fff;
+    border-color: #640023;
+}
+
+/* Mobile Responsive */
+@media (max-width: 576px) {
+    .category-wrapper {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        overflow-x: auto;
+        padding: 0 10px 10px;
+        transform: none;
+    }
+
+    .category-item {
+        padding: 10px 20px;
+        font-size: 15px;
+        flex-shrink: 0;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .product-image {
+        height: 130px;
+    }
+
+    .product-info h3 {
+        font-size: 12px;
+    }
+
+    .toolbar-select,
+    .sort-select {
+        min-width: 85px;
+    }
+}
