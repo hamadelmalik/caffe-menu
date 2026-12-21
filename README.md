@@ -1,90 +1,123 @@
-# Cafe Menu – Laravel
+# ☕ Cafe Menu – Coffee Shop Management System
 
-A dynamic coffee shop menu and management system built with Laravel and MySQL.
+A dynamic coffee shop menu and management system built with **Laravel 9, PHP, and MySQL**.
 
-## Overview
+## 📸 Screenshots
 
-Cafe Menu is a web-based application designed to display coffee shop products and categories through a user-friendly interface, with an admin dashboard for managing menu content.
+### Homepage
 
-## Features
+![Cafe Menu Homepage](screenshots/homepage.png)
+
+## 📖 Overview
+
+Cafe Menu is a web-based coffee shop application designed to display products and categories through a modern and user-friendly interface.
+
+The system includes an admin dashboard that allows administrators to manage menu categories and products dynamically through a MySQL database.
+
+## ✨ Features
 
 - Dynamic menu categories and products.
+- Database-driven menu content.
 - Product images and descriptions.
+- Responsive frontend interface.
 - Admin dashboard.
 - Category management (Create, Read, Update, Delete).
-- Product management.
-- Database-driven menu content.
-- Responsive frontend interface.
+- Product management (Create, Read, Update, Delete).
+- Product image upload and management.
+- Organized Laravel application structure.
 
-## Technologies
+## 🛠️ Technologies Used
 
-- PHP
-- Laravel 9
-- MySQL
-- HTML5 & CSS3
-- JavaScript
-- Tailwind CSS
-- Vite
+| Technology | Purpose |
+|---|---|
+| PHP | Backend programming |
+| Laravel 9 | Backend framework |
+| MySQL | Database |
+| HTML5 | Page structure |
+| CSS3 | Styling |
+| JavaScript | Frontend interactions |
+| Tailwind CSS | UI styling |
+| Vite | Frontend asset management |
 
-## Installation
+## ⚙️ Installation
 
-1. Clone the repository:
+### 1. Clone the repository
 
-   ```bash
-   git clone https://github.com/hamadelmalik/caffe-menu.git
-   ```
+```bash
+git clone https://github.com/hamadelmalik/caffe-menu.git
+```
 
-2. Navigate to the project directory:
+### 2. Navigate to the project directory
 
-   ```bash
-   cd caffe-menu
-   ```
+```bash
+cd caffe-menu
+```
 
-3. Install PHP dependencies:
+### 3. Install PHP dependencies
 
-   ```bash
-   composer install
-   ```
+```bash
+composer install
+```
 
-4. Create your environment file:
+### 4. Create the environment file
 
-   ```bash
-   cp .env.example .env
-   ```
+```bash
+cp .env.example .env
+```
 
-5. Generate the application key:
+On Windows PowerShell, you can use:
 
-   ```bash
-   php artisan key:generate
-   ```
+```powershell
+Copy-Item .env.example .env
+```
 
-6. Configure your MySQL database in the `.env` file.
+### 5. Generate the application key
 
-7. Run migrations:
+```bash
+php artisan key:generate
+```
 
-   ```bash
-   php artisan migrate
-   ```
+### 6. Configure the database
 
-8. Install frontend dependencies:
+Create a MySQL database and update the database settings in your `.env` file.
 
-   ```bash
-   npm install
-   npm run build
-   ```
+### 7. Run database migrations
 
-9. Start the Laravel development server:
+```bash
+php artisan migrate
+```
 
-   ```bash
-   php artisan serve
-   ```
+### 8. Install frontend dependencies
 
-## Repository
+```bash
+npm install
+npm run build
+```
+
+### 9. Start the Laravel development server
+
+```bash
+php artisan serve
+```
+
+Open your browser:
+
+```text
+http://127.0.0.1:8000
+```
+
+## 📂 Project Repository
 
 [GitHub – Cafe Menu](https://github.com/hamadelmalik/caffe-menu)
 
-## Developer
+## 👨‍💻 Developer
 
-Hamad Abdallah Elzebair
+**Hamad Abdallah Elzebair**
 
-**Laravel Backend Developer | Flutter Developer | UI/UX Designer**
+Laravel Backend Developer | Flutter Developer | UI/UX Designer
+
+- GitHub: [@hamadelmalik](https://github.com/hamadelmalik)
+
+---
+
+*Built with Laravel and MySQL.*
